@@ -11,7 +11,7 @@ seg(){ # in out start dur [speed]
 }
 ui(){ # still -> slow push on obsidian, with honest caption
   ffmpeg -v error -y -loop 1 -t "$3" -i "$1" -i "$4" -filter_complex \
-  "color=c=0x0B0B0F:s=1920x1080:r=24:d=$3[bg];[0:v]scale=1600:-1,format=rgba[s];[s]scale='1600+t*14':-1:eval=frame[z];[bg][z]overlay=(W-w)/2:(H-h)/2+20[o];[o][1:v]overlay=0:0,$V,fade=in:st=0:d=0.35,fade=out:st=$(echo "$3-0.35"|bc):d=0.35" \
+  "color=c=0x0B0B0F:s=1920x1080:r=24:d=$3[bg];[0:v]scale=1440:-1,format=rgba[s];[s]scale='1440+t*10':-1:eval=frame[z];[bg][z]overlay=(W-w)/2:(H-h)/2-40[o];[o][1:v]overlay=0:0,$V,fade=in:st=0:d=0.35,fade=out:st=$(echo "$3-0.35"|bc):d=0.35" \
   -c:v libx264 -crf 14 -preset slow "$2"
 }
 seg $S/A_pencil.mp4   s1.mp4 0   5.6 0.9

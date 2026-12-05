@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:02,400
+Monday. Seven a.m.
+
+2
+00:00:03,150 --> 00:00:07,730
+Forty messages... three quotes...
+and an invoice that's overdue.
+
+3
+00:00:08,910 --> 00:00:10,480
+This is RouteHQ.
+
+4
+00:00:10,810 --> 00:00:13,930
+Lane lays out your morning,
+and shows you what needs you first.
+
+5
+00:00:14,500 --> 00:00:15,910
+It drafts the reply.
+
+6
+00:00:16,590 --> 00:00:19,850
+It answers from your own files...
+and shows you the source.
+
+7
+00:00:20,860 --> 00:00:23,110
+And nothing goes out until you approve it.
+
+8
+00:00:23,600 --> 00:00:25,840
+All of it, on your own computer.
+
+9
+00:00:26,750 --> 00:00:30,600
+RouteHQ, with Lane.
+A clearer way forward.
+
+10
+00:00:31,240 --> 00:00:33,050
+Built by Arkhon Industries.
+

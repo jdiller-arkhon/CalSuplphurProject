@@ -25,6 +25,6 @@
 | 5 | 0:21–0:26 | Drone inspection pass over solar farm | `a77b427f` (1080p) | parallel tracking, golden hour | Real work in the field |
 | 6 | 0:26–0:32 | Real product UI: Roster portal, then RouteHQ with Lane panel | Authentic screen captures (see Brand-Assets) | slow 3 % push, device-free float on obsidian | Products, truthfully shown |
 | 7 | 0:32–0:37 | Periwinkle light plane sweeps machined aluminium, fades to black | `ebc673a6` (1080p) | 100 mm macro glide | Craft; transition to mark |
-| 8 | 0:37–0:48 | Star blooms → wordmark → "Beyond what is." → URL | Approved SVG logo, Inter Display | — | Brand lock-up |
+| 8 | 0:35–0:47 | Silver A lockup fades in → "Beyond what is." → URL (approved raster lockup) → "Beyond what is." → URL | Approved SVG logo, Inter Display | — | Brand lock-up |
 
-Transitions: hard cuts on VO phrase ends; 1→2 cut on the pencil stopping; 7→8 the light line resolves into the star's horizontal axis (match on form).
+Transitions: hard cuts on VO phrase ends; 1→2 cut on the pencil stopping; 7→8 the light line fades to black into the lockup.

@@ -1,0 +1,4 @@
+# Raw generated footage is kept out of git (large); job IDs in STORYBOARD.md can re-fetch it.
+*/source/*.mp4
+*/source/*_sheet.png
+Brand-Assets/*/captures/*.webm
